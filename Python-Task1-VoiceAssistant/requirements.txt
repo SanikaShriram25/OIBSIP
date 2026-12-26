@@ -1,0 +1,5 @@
+SpeechRecognition>=3.10.0
+pyttsx3>=2.90
+wikipedia>=1.4.0
+# Optional for microphone input (may require C++ build tools on newer Python versions):
+# PyAudio>=0.2.14
